@@ -1,4 +1,6 @@
 .env
-logs/
+logs/dag_id=reddit_etl
+logs/dag_processor_manager
+logs/scheduler
 __pycache__/
 docker-compose.yaml
