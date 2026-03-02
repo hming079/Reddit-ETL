@@ -7,6 +7,7 @@ This project builds an end-to-end data pipeline that extracts data from the Redd
 The goal of this project is to demonstrate core data engineering concepts at an intern / junior level rather than large-scale production systems.
 
 ---
+<img width="1502" height="798" alt="image" src="https://github.com/user-attachments/assets/99e07b1e-6de1-4a24-9657-6097594db03e" />
 
 ## Architecture
 
